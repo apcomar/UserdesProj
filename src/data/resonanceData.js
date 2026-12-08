@@ -1,0 +1,83 @@
+export const PLAYLISTS = [
+  {
+    id: 'all',
+    name: 'All Tracks',
+    tagline: 'Full Resonance rotation',
+  },
+  {
+    id: 'Genggeng',
+    name: 'Genggeng',
+    tagline: 'Late-night hip-hop & street energy',
+  },
+  {
+    id: 'Bakbakan',
+    name: 'Bakbakan',
+    tagline: 'High-voltage anthems & heavy hits',
+  },
+];
+
+export const TRACKS = [
+  {
+    id: 1,
+    title: 'Panaginip',
+    artist: 'Nicole',
+    playlist: 'Bakbakan',
+    duration: '3:42',
+    cover: '/panaginip.jfif',
+    accent: '#FF5500',
+  },
+  {
+    id: 2,
+    title: 'Ako Ang Bagyo',
+    artist: 'SHEAN',
+    playlist: 'Bakbakan',
+    duration: '3:18',
+    cover: '/bagyo.jfif',
+    accent: '#FF5500',
+  },
+  {
+    id: 3,
+    title: 'Blow My Mind',
+    artist: 'Blazinbone ft. Louie Grammz',
+    playlist: 'Genggeng',
+    duration: '3:54',
+    cover: '/blowmymind.jfif',
+    accent: '#FF5500',
+  },
+  {
+    id: 4,
+    title: 'Halik Sobrang Diin',
+    artist: 'Gat Putch ft. Tu$ Brother$',
+    playlist: 'Genggeng',
+    duration: '4:05',
+    cover: '/diin.jfif',
+    accent: '#FF5500',
+  },
+  {
+    id: 5,
+    title: 'Closer',
+    artist: 'Gehlee',
+    playlist: 'Bakbakan',
+    duration: '3:27',
+    cover: '/gehlee.jfif',
+    accent: '#FF5500',
+  },
+  {
+    id: 6,
+    title: 'Totoong Tayo',
+    artist: 'Resonance Collective',
+    playlist: 'Bakbakan',
+    duration: '3:49',
+    cover: '/tayo.jfif',
+    accent: '#FF5500',
+  },
+  {
+    id: 7,
+    title: 'As It Was',
+    artist: 'Harry Styles',
+    playlist: 'Genggeng',
+    duration: '2:47',
+    cover: '/asitwas.jfif',
+    accent: '#FF5500',
+  },
+];
